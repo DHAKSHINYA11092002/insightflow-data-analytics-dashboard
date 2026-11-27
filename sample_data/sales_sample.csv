@@ -1,0 +1,25 @@
+order_id,region,category,sales,quantity,discount,customer_type
+1001,South,Electronics,1250,2,0.05,Returning
+1002,North,Furniture,840,1,0.10,New
+1003,West,Office Supplies,320,5,0.00,Returning
+1004,South,Furniture,1120,2,0.15,New
+1005,East,Electronics,2180,3,0.05,Returning
+1006,West,Office Supplies,450,7,0.00,New
+1007,North,Electronics,1760,2,0.10,Returning
+1008,South,Office Supplies,280,4,0.00,New
+1009,East,Furniture,980,1,0.20,Returning
+1010,West,Electronics,1540,2,0.05,New
+1011,South,Electronics,1320,2,0.05,Returning
+1012,North,Furniture,760,1,0.10,New
+1013,East,Office Supplies,390,6,0.00,Returning
+1014,West,Furniture,1050,2,0.15,New
+1015,South,Office Supplies,,3,0.00,Returning
+1016,East,Electronics,2050,3,0.05,New
+1017,North,Office Supplies,410,5,0.00,Returning
+1018,West,Electronics,1680,2,0.10,New
+1019,South,Furniture,920,1,0.15,Returning
+1020,East,Office Supplies,360,6,0.00,New
+1021,North,Electronics,1890,3,0.05,Returning
+1022,West,Furniture,1180,2,0.10,New
+1023,South,Electronics,1420,2,0.05,Returning
+1024,East,Furniture,870,1,0.20,New
